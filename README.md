@@ -97,7 +97,7 @@ All four queries are in `queries.sql`, in order, and each one is labelled with a
 - `schema.sql`: table creation SQL
 
 ## Viva Video
-[Viva video link](PASTE_YOUR_VIDEO_LINK_HERE)
+[Viva video link](https://drive.google.com/file/d/1P8r3VYTQRwnMG-_nswPjMAogXbd0WfJ_/view?usp=sharing)
 
 ## Conclusion
 EventHive shows how an event booking platform can be modelled with three related tables and queried with joins, existence checks, filters and grouped reports.
